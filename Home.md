@@ -1,1 +1,1 @@
-Welcome to the DecalUploaderV2 wiki!
+List of methods [/wiki/Methods](https://github.com/Roblox-Thot/DecalUploaderV2/wiki/Methods)
